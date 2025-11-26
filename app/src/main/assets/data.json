@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "title": "Pemrosesan Data Background",
+    "description": "Belajar memproses data JSON menggunakan coroutine.",
+    "category": "Materi"
+  },
+  {
+    "id": 2,
+    "title": "Notifikasi Lokal",
+    "description": "Menampilkan notifikasi setelah data selesai diproses.",
+    "category": "Fitur"
+  },
+  {
+    "id": 3,
+    "title": "Arsitektur MVVM",
+    "description": "Menerapkan pola MVVM pada aplikasi Android sederhana.",
+    "category": "Arsitektur"
+  }
+]
